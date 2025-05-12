@@ -8,3 +8,6 @@ Do I have ability foregoing something now so that future generation can benefit 
 
 In big cities...empathy goes away.
 Psychopaty comes in.
+
+
+Growth starts with honesty, and acknowledging your struggles is a huge step.
