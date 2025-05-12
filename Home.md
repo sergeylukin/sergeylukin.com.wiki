@@ -11,3 +11,5 @@ Psychopaty comes in.
 
 
 Growth starts with honesty, and acknowledging your struggles is a huge step.
+
+I'm proud of myself for showing up, even when it's hard.
